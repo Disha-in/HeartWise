@@ -1,4 +1,4 @@
-# ❤️ HeartWise — Heart Disease Risk Prediction
+# 🫀 HeartWise — Heart Disease Risk Prediction
 
 An AI-powered heart disease risk screening application built using a deep learning regression model trained on clinical patient data.
 
